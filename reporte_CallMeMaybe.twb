@@ -1,0 +1,852 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20253.25.1117.1115                               -->
+<workbook original-version='18.1' source-build='2025.3.0 (20253.25.1117.1115)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <repository-location id='reporte_CallMeMaybe' path='/workbooks' revision='1.0' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='telecom_dataset_new' inline='true' name='federated.17f3vd31hu3h5j1emw86j145bxyp' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='telecom_dataset_new' name='textscan.082fyx31m2417d157u1l90gv8skj'>
+            <connection class='textscan' directory='C:/Users/ralf_/Documents/curso_data/Proyecto_final/Tarea_1' filename='telecom_dataset_new.csv' password='' server='' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.082fyx31m2417d157u1l90gv8skj' name='telecom_dataset_new.csv' table='[telecom_dataset_new#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='es_MX' separator=','>
+            <column datatype='integer' name='user_id' ordinal='0' />
+            <column datatype='string' name='date' ordinal='1' />
+            <column datatype='string' name='direction' ordinal='2' />
+            <column datatype='boolean' name='internal' ordinal='3' />
+            <column datatype='integer' name='operator_id' ordinal='4' />
+            <column datatype='boolean' name='is_missed_call' ordinal='5' />
+            <column datatype='integer' name='calls_count' ordinal='6' />
+            <column datatype='integer' name='call_duration' ordinal='7' />
+            <column datatype='integer' name='total_call_duration' ordinal='8' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[telecom_dataset_new.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;es&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;es_MX&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>user_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[user_id]</local-name>
+            <parent-name>[telecom_dataset_new.csv]</parent-name>
+            <remote-alias>user_id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>date</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[date]</local-name>
+            <parent-name>[telecom_dataset_new.csv]</parent-name>
+            <remote-alias>date</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>direction</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[direction]</local-name>
+            <parent-name>[telecom_dataset_new.csv]</parent-name>
+            <remote-alias>direction</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LES_RES' />
+            <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>internal</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[internal]</local-name>
+            <parent-name>[telecom_dataset_new.csv]</parent-name>
+            <remote-alias>internal</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>operator_id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[operator_id]</local-name>
+            <parent-name>[telecom_dataset_new.csv]</parent-name>
+            <remote-alias>operator_id</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>is_missed_call</remote-name>
+            <remote-type>11</remote-type>
+            <local-name>[is_missed_call]</local-name>
+            <parent-name>[telecom_dataset_new.csv]</parent-name>
+            <remote-alias>is_missed_call</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>boolean</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>calls_count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[calls_count]</local-name>
+            <parent-name>[telecom_dataset_new.csv]</parent-name>
+            <remote-alias>calls_count</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>call_duration</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[call_duration]</local-name>
+            <parent-name>[telecom_dataset_new.csv]</parent-name>
+            <remote-alias>call_duration</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>total_call_duration</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[total_call_duration]</local-name>
+            <parent-name>[telecom_dataset_new.csv]</parent-name>
+            <remote-alias>total_call_duration</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Duración de llamadas efectivas' datatype='integer' name='[Calculation_0102006210330624]' role='measure' type='quantitative'>
+        <calculation class='tableau' formula='IF [is_missed_call]= FALSE then [call_duration] END' />
+      </column>
+      <column aggregation='None' datatype='integer' name='[Call Duration (agrupación)]' role='dimension' type='quantitative'>
+        <calculation class='bin' decimals='3' formula='[call_duration]' peg='0' size='2958' />
+      </column>
+      <column aggregation='None' caption='Duración de llamadas efectivas (agrupación) 2' datatype='integer' name='[Duración de llamadas efectivas (agrupación) 2]' role='dimension' type='ordinal'>
+        <calculation class='bin' decimals='2' formula='[Calculation_0102006210330624]' peg='0' size='100' />
+      </column>
+      <column aggregation='None' caption='Duración de llamadas efectivas (agrupación)' datatype='integer' name='[Duración de llamadas efectivas (agrupación)]' role='dimension' type='ordinal'>
+        <calculation class='bin' decimals='1' formula='[Calculation_0102006210330624]' peg='0' size='60' />
+      </column>
+      <column caption='telecom_dataset_new.csv' datatype='table' name='[__tableau_internal_object_id__].[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]' role='measure' type='quantitative' />
+      <column caption='Call Duration' datatype='integer' name='[call_duration]' role='measure' type='quantitative' />
+      <column caption='Calls Count' datatype='integer' name='[calls_count]' role='measure' type='quantitative' />
+      <column caption='Date' datatype='string' name='[date]' role='dimension' type='nominal' />
+      <column caption='Direction' datatype='string' name='[direction]' role='dimension' type='nominal' />
+      <column caption='Internal' datatype='boolean' name='[internal]' role='dimension' type='nominal'>
+        <aliases>
+          <alias key='false' value='Externa' />
+          <alias key='true' value='Interna' />
+        </aliases>
+      </column>
+      <column caption='Is Missed Call' datatype='boolean' name='[is_missed_call]' role='dimension' type='nominal' />
+      <column caption='Operator Id' datatype='integer' name='[operator_id]' role='dimension' type='ordinal' />
+      <column caption='Total Call Duration' datatype='integer' name='[total_call_duration]' role='measure' type='quantitative' />
+      <column caption='User Id' datatype='integer' name='[user_id]' role='dimension' type='ordinal' />
+      <column-instance column='[internal]' derivation='None' name='[none:internal:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='es_ES' class='hyper' dbname='C:/Users/ralf_/AppData/Local/Temp/TableauTemp/#TableauTemp_0mghxpi1udnm2n12fj50s1me7lq4.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='01/10/2026 09:40:37 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>user_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[user_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>user_id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>telecom_dataset_new.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>597</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>date</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>date</remote-alias>
+              <ordinal>1</ordinal>
+              <family>telecom_dataset_new.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>150</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>direction</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[direction]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>direction</remote-alias>
+              <ordinal>2</ordinal>
+              <family>telecom_dataset_new.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LES_RES' />
+              <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>internal</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[internal]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>internal</remote-alias>
+              <ordinal>3</ordinal>
+              <family>telecom_dataset_new.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>operator_id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[operator_id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>operator_id</remote-alias>
+              <ordinal>4</ordinal>
+              <family>telecom_dataset_new.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1907</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>is_missed_call</remote-name>
+              <remote-type>11</remote-type>
+              <local-name>[is_missed_call]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>is_missed_call</remote-alias>
+              <ordinal>5</ordinal>
+              <family>telecom_dataset_new.csv</family>
+              <local-type>boolean</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>calls_count</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[calls_count]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>calls_count</remote-alias>
+              <ordinal>6</ordinal>
+              <family>telecom_dataset_new.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>338</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>call_duration</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[call_duration]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>call_duration</remote-alias>
+              <ordinal>7</ordinal>
+              <family>telecom_dataset_new.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5171</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>total_call_duration</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[total_call_duration]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>total_call_duration</remote-alias>
+              <ordinal>8</ordinal>
+              <family>telecom_dataset_new.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4225</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-aliased-fields='true' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:internal:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>true</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>false</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Estados Unidos Mexicanos&quot;' />
+      </semantic-values>
+      <field-sort-info field-sort-order-type='custom-order'>
+        <field-sort-custom-order field='user_id' />
+        <field-sort-custom-order field='date' />
+        <field-sort-custom-order field='direction' />
+        <field-sort-custom-order field='internal' />
+        <field-sort-custom-order field='operator_id' />
+        <field-sort-custom-order field='is_missed_call' />
+        <field-sort-custom-order field='calls_count' />
+        <field-sort-custom-order field='call_duration' />
+        <field-sort-custom-order field='Calculation_0102006210330624' />
+        <field-sort-custom-order field='total_call_duration' />
+        <field-sort-custom-order field='Geometry (generated)' />
+        <field-sort-custom-order field='Latitude (generated)' />
+        <field-sort-custom-order field='Longitude (generated)' />
+        <field-sort-custom-order field='Call Duration (agrupación)' />
+        <field-sort-custom-order field=':Measure Names' />
+        <field-sort-custom-order field='Multiple Values' />
+      </field-sort-info>
+      <filter class='categorical' column='[internal]' filter-group='2'>
+        <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+          <groupfilter function='member' level='[internal]' member='false' />
+          <groupfilter function='member' level='[internal]' member='true' />
+        </groupfilter>
+      </filter>
+      <object-graph>
+        <objects>
+          <object caption='telecom_dataset_new.csv' id='telecom_dataset_new.csv_6720F96E32D149BDAD29433A836CE64F'>
+            <properties context=''>
+              <relation connection='textscan.082fyx31m2417d157u1l90gv8skj' name='telecom_dataset_new.csv' table='[telecom_dataset_new#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='es_MX' separator=','>
+                  <column datatype='integer' name='user_id' ordinal='0' />
+                  <column datatype='string' name='date' ordinal='1' />
+                  <column datatype='string' name='direction' ordinal='2' />
+                  <column datatype='boolean' name='internal' ordinal='3' />
+                  <column datatype='integer' name='operator_id' ordinal='4' />
+                  <column datatype='boolean' name='is_missed_call' ordinal='5' />
+                  <column datatype='integer' name='calls_count' ordinal='6' />
+                  <column datatype='integer' name='call_duration' ordinal='7' />
+                  <column datatype='integer' name='total_call_duration' ordinal='8' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Duration_calls'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname='Tableau Semibold'>Duración de llamadas</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='telecom_dataset_new' name='federated.17f3vd31hu3h5j1emw86j145bxyp' />
+          </datasources>
+          <datasource-dependencies datasource='federated.17f3vd31hu3h5j1emw86j145bxyp'>
+            <column caption='Duración de llamadas efectivas' datatype='integer' name='[Calculation_0102006210330624]' role='measure' type='quantitative'>
+              <calculation class='tableau' formula='IF [is_missed_call]= FALSE then [call_duration] END' />
+            </column>
+            <column aggregation='None' caption='Duración de llamadas efectivas (agrupación)' datatype='integer' name='[Duración de llamadas efectivas (agrupación)]' role='dimension' type='ordinal'>
+              <calculation class='bin' decimals='1' formula='[Calculation_0102006210330624]' peg='0' size='60' />
+            </column>
+            <column caption='Call Duration' datatype='integer' name='[call_duration]' role='measure' type='quantitative' />
+            <column caption='Direction' datatype='string' name='[direction]' role='dimension' type='nominal' />
+            <column caption='Is Missed Call' datatype='boolean' name='[is_missed_call]' role='dimension' type='nominal' />
+            <column-instance column='[Duración de llamadas efectivas (agrupación)]' derivation='None' name='[none:Duración de llamadas efectivas (agrupación):ok]' pivot='key' type='ordinal' />
+            <column-instance column='[direction]' derivation='None' name='[none:direction:nk]' pivot='key' type='nominal' />
+            <column-instance column='[is_missed_call]' derivation='None' name='[none:is_missed_call:nk]' pivot='key' type='nominal' />
+            <column-instance column='[total_call_duration]' derivation='Sum' name='[sum:total_call_duration:qk]' pivot='key' type='quantitative' />
+            <column caption='Total Call Duration' datatype='integer' name='[total_call_duration]' role='measure' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:is_missed_call:nk]'>
+            <groupfilter function='member' level='[none:is_missed_call:nk]' member='false' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:is_missed_call:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='width' field='[federated.17f3vd31hu3h5j1emw86j145bxyp].[sum:total_call_duration:qk]' value='68' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:direction:nk]' />
+            </encodings>
+            <style>
+              <style-rule element='pane'>
+                <format attr='minheight' value='744' />
+                <format attr='maxheight' value='744' />
+                <format attr='minwidth' value='9060' />
+                <format attr='maxwidth' value='9060' />
+                <format attr='aspect' value='0' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.17f3vd31hu3h5j1emw86j145bxyp].[sum:total_call_duration:qk]</rows>
+        <cols>[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:Duración de llamadas efectivas (agrupación):ok]</cols>
+        <show-full-range>
+          <column>[federated.17f3vd31hu3h5j1emw86j145bxyp].[Duración de llamadas efectivas (agrupación) 2]</column>
+          <column>[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:Call Duration (agrupación):qk]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{1DF9F1D0-0130-4C31-908D-092812849645}' />
+    </worksheet>
+    <worksheet name='calls_in_out'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run fontname='Tableau Semibold'>Participación de llamadas internas y externas</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='telecom_dataset_new' name='federated.17f3vd31hu3h5j1emw86j145bxyp' />
+          </datasources>
+          <datasource-dependencies datasource='federated.17f3vd31hu3h5j1emw86j145bxyp'>
+            <column caption='Calls Count' datatype='integer' name='[calls_count]' role='measure' type='quantitative' />
+            <column-instance column='[calls_count]' derivation='Count' name='[cnt:calls_count:qk]' pivot='key' type='quantitative' />
+            <column caption='Internal' datatype='boolean' name='[internal]' role='dimension' type='nominal'>
+              <aliases>
+                <alias key='false' value='Externa' />
+                <alias key='true' value='Interna' />
+              </aliases>
+            </column>
+            <column-instance column='[internal]' derivation='None' name='[none:internal:nk]' pivot='key' type='nominal' />
+            <column-instance column='[calls_count]' derivation='Count' name='[pcto:cnt:calls_count:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' type='PctTotal' />
+            </column-instance>
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:internal:nk]'>
+            <groupfilter function='level-members' level='[none:internal:nk]' user:ui-enumeration='all' user:ui-exclude='true' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:internal:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:internal:nk]' />
+              <wedge-size column='[federated.17f3vd31hu3h5j1emw86j145bxyp].[cnt:calls_count:qk]' />
+              <size column='[federated.17f3vd31hu3h5j1emw86j145bxyp].[cnt:calls_count:qk]' />
+              <text column='[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:internal:nk]' />
+              <text column='[federated.17f3vd31hu3h5j1emw86j145bxyp].[pcto:cnt:calls_count:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run fontname='Tableau Semibold' fontsize='14'>Internas</run>
+                <run>Æ&#10;</run>
+                <run fontname='Tableau Semibold' fontsize='14'><![CDATA[<[federated.17f3vd31hu3h5j1emw86j145bxyp].[pcto:cnt:calls_count:qk]>]]></run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{6C2EF21B-3672-40C3-87B3-6F4D93F60B8F}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' name='Duration_calls'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='175'>
+            <card param='[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:is_missed_call:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:direction:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:Call Duration (agrupación):qk]</field>
+            <field>[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:Duración de llamadas efectivas (agrupación):ok]</field>
+            <field>[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:direction:nk]</field>
+            <field>[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:is_missed_call:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{E5FA5F08-296F-4341-A44C-CE24641BE206}' />
+    </window>
+    <window class='worksheet' maximized='true' name='calls_in_out'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='175'>
+            <card param='[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:internal:nk]' type='filter' />
+            <card pane-specification-id='0' param='[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:internal:nk]' type='color' />
+            <card pane-specification-id='0' param='[federated.17f3vd31hu3h5j1emw86j145bxyp].[cnt:calls_count:qk]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+        <highlight>
+          <color-one-way>
+            <field>[federated.17f3vd31hu3h5j1emw86j145bxyp].[none:internal:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{4674936B-88E6-44C8-B7A9-5A9AD90E2130}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Duration_calls' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAgAElEQVR4nO2debBkV33fP+eu3be3t8++SRpJgySDJBaBwAIJxRhCAhgC5YRgJy7H5aqU
+      K0lV7CxUnApZiGPHyR+pkKLKJi6TxIYCU9gUtmxEQAgZIrRZzIw0Gs3y5s1bu/v1dvtuJ390
+      v9uvu++T+s1b+r3p86mSps/vnXvPub97v3f/3iOklBKFYkTRht0BhWKYKAEoRholAMW24NWK
+      PPnUD6g2/A3rLC0tUSkuUXW761ydnY1/z16d7SonMXs1+e+Ls5e4tlSOy6HnUnebLC2vJNZv
+      lBYQ6hpAsR2sXnmOC80pFs8+yeFb30C5tAqpNI3L59Anj5LJjmFTZWlphbTlsFIqc88DP8n1
+      l37EXLFK1og4eNsbqVy/SqiDFdQIhcml2Xks0+b0mTP8+OwrHJ9xWCp75I0qoTFJPRK89x33
+      8I1vfgvp+YwdPkijHjKe00ghue45HEyHCMMAI80L5y9wtKBz8p63s3j5ZXUEUGwPmpnm1fN/
+      xcEjx3jp3FkanuT24wdoSJ0g8JESgqC154/CiOMnThD6Ab7vk81mqDdc0qkUmUyGjJOmuNpA
+      x+fIkSMcO36Ey1fmyaZTNH2frKNTcQW2maZZWcYLIqRmcuLkaSbzKXTDRErJ2IFDZCwNzc7x
+      yoVXCYMquZzDzPQ0s1evYeiaOgIoth8pJUKIrt/r/wVB+89xGSQIgUiYR6deN0KAlHTNHyS9
+      VTvtdkUJGqXtFUAYhui6vl2z2zX+5zef5U//8kJc/lc//xCnj04OsUc3RtML+Puf/VpcPnNy
+      mn/xyXcNsUd7H2PYHdgLNL2ASsOLy2G0Pw+KErqWo+5ufEGqaKEEsMe4OFfi13/n8bj88H2n
+      +NT73ji8Dt3kKAHsMcIoolR147Lai+8s6i6QYqRRAlCMNEoAipFGCUAx0ozcRfC3nr7I2SvL
+      cfnj77krsZ7rBTS9IC47KRPT2H/POBSvzcgJ4PlXFvjzpy/G5Q88cDqx3pcef5E/fPzFuPzr
+      P/8Q954+tOP9U+wu6hRIMdIoAShGGiUAxUgz8DWA16hy+foKlgjIFsYpF1dIZTOYkY6ZzVHI
+      pnayn4pt5tOf/wsa7Yv8qYLDr/3tdw65R8NhYAGcO3uWaqBxZLpAcWmF3NQYpYU5llcC3vbA
+      GwnDkCiKEl9b3UtEPf0Lw7AvFoVh33JEYUQQBOw0URh2laUcvN2wb1q54bQvXyvGr1lUG96u
+      LNteZGAB3HPvmymVSzTrNeyMjVepMHXwKEcO6VSqDQo5B2DPvw6trXvHHFr97Y1put71Lnor
+      pmEYO3/TTOvJnxAauq53v+Mu+pcDIIi6y0KIDfssen7vxrLtRTa11GOFMSiMtUtTO9Cd/cf3
+      X7zKH333XFz+6ENnuP+Ow9vaxrXlKr/8W38clx964wn+8cffvq1tjCqjKfttpFhp8OKri53y
+      /aeG2Jutcf7KMn7QOo0ydI07jt/8OzklgCFScz0uX+98xWCy4AyxN/DZLz7BUrkOwFg2xRf+
+      +YeG2p/dQAlgB3juwjxf/vaP4/JPv+02HrjraF+9V64V+Zef/1Zc/vBP3sk77zm+K31UtNjz
+      Arh0vUTTbx2WNSG47ejEkHv0+qxUGjzz8vW4/OY7t/eaQLF97HkB/Mb//h5XFlYBsE2dP/jX
+      HxtyjxQ3E3teAEn87jeeYXZxNS7/s0++K/G24PxKldo6S+HxA4Uttfu1J87xxceej8v/6GMP
+      bGl+W6FUdfml3/x6XL7/9sP8w59569D6s1/ZlwJ48dVFzq17pZm1T8v08DvfeIYn/+pqXP78
+      P/3gltoNgohGs/PAaJhfj5BSdvWl6Y/mg6ytsi8FoNgcn/y3X0G2xXry0Bif+YWHh9yjvYMS
+      wAhQqTfjJ8k79ZWJ//jFJ3j+4kJc/u//5ANkUta2tlGpNylXm3F5opDGsc0tzVMJYJf40fk5
+      fvtLT8Xln3noDKcOjb3GFPuLmuuzWutsnDvxStif/eAVvvDNZ+Pyr/7sg7zj7mNbmqcSwC7h
+      h93f+3G9/XHO/r0XrlBrf21O0zUeuW//PulO4qYRQLHSwAs6b0NOFzJD7M3Nwxcfe77rNrQS
+      wB7lt//wqa6HT7//6Y8MsTeK/cLgApCSIAyRUYjQTcLAwzSttT+h68pcpujmc1/7IU+f7+yU
+      /v0vPsJEPj3EHnVTd/3BBbBaXOLyYomcpRNFEnSBJCJ0BQePHyWbtpBSEkXR689sC0RRRO/1
+      VSQj6IkmGXOklMiEer01k6cledr+ifumlwPGkEltJ0y7YR/7p01aH70xmRBLqrdRrDOX7r4U
+      Ky7XV6pxLGibpm6UpPxvZX5f/c6PBxfA/MIC1UqD3MwMkVfHSmdp1FZxG6BpWpz8nXaEJc5f
+      9qZ/0A2kHRtgIyZhY29N27tSGGx+9E3aWsEJG3uCyja3fD3z27jeYDuRJAbN/1a2j6T8b2l+
+      bOIU6PSdd3HC8/A9F808iN+oMTN9AF1oRFEUi2CnHWG6rvc99NU0DdET1bT+U7KN6vW+RSE0
+      rc8RJjTR7xzTNITWX68/pvX1RwiB1ltPCERvPZJjGy1fz5L0rQ9Bv2uvE+t3y/Wy0fodNP9J
+      01+cKzK33DlS3HPLDDnH7p8+If9J8/v2M69y9nLnTYGPvvsMk/n+V82FEJu7CLYsC8tqnfen
+      7fUPOfa2DVKxt3nshxf5+pPn4/Jnf+m93Hm8XwCD8twrCzz2w1fi8k+95dZEAYD6LIpixLlp
+      boMq9gffee4yL1/tnJ586F13DrE3e0wAX3r8Rapu66lj2jL5+MPJH65V7F9+dH6u69usj9x/
+      yxB7s8cE8I2nXu7ypCoBKHaaPSUAxf4g6vFBJHiRdo3zV5b5yx/PxuXNnlIpASg2za997rEu
+      Q9JXPvPxofXlwrWVrs/YP/qWzZ1SKQEoRoI/+f5LPPH8lbj8ix+8D1ACUIwIc8sVXlhn2Fnz
+      iqvnAIqRRglAMdIM7RTo60+ex29/zjibtnj0zcO9H6wYTYYmgC/+2fPxedjhyawSgGIoqItg
+      xZ7k28+8yhMvdO7afOLhu3eknYEFUCkX8SINAhfddvDqVTKFAgY6IeCkb/ztPYWilysLqzz1
+      YucB10+/7bYdaWdgAWiaYGF+EeHXGRufBktn9spFyqWAN953z6aHSJI9v1tD9HRPmzRsTxAE
+      fW0EYX8sTBjmKGk4pM0MkdRynq2LRVGfIymKIno9SlEU9Q1f1Ir1OLMimThEUn9MJg6HNMgQ
+      SZJW7PXznzy80k7kX/bmdcD8hwn5D8Mw/ghYp17Y9/R6bd0NLAC34aIJwdjEJNV6HVkLsNJZ
+      Dlk6tYbL+CaHSEoeoqf7mXrSsD2GYfSZVQy9P6YnDHOUNBzSZoZI0kT3TTMtweiiaRqa3h/r
+      zUsr1mN00UTiEEn9sQSjywax3hwKWrHXz3/y8Eo7kX/Rm9cB868n5F/X9T5Dkq7pfeajtXU3
+      sAAmpg8wMd36PbMWFL0+IIVifzGwAHoVqVDcDKgHYYqRRglAMdLsynOA7zx7Kb6/kE1b3Hf7
+      od1oVqF4XXZFAL/5B0/G33S59fC4EoBiz6BOgRQjjRKAYqRRAlCMNEoAipFGCUAx0igBKEYa
+      JQDFSKMEoBhplAAUI83AT4LLxWW8SEOLmuh2lkalRHZsDEPohAiyTmon+6lQ7AgDHwEs02Bp
+      aRHXk6zMXUVPp5ibvcRzz50jlbJjR1gQBH3/rWdwR9I+doSF/THlCNvnjrB6vYFhmgTNGkba
+      YXVlhVQmz/G0QaXWGNgRNrgjSTnCQDnCOrE95AiLUY4wxT5HOcIUI426C6QYaZQAFCNNogAu
+      XTjLk0/+gIYfJv1ZobhpSLwGWFxYQJLe7b4MjY9mvs37Jv9PXJ4x7uKHQ+zPsHiH/QKVVAmA
+      TCoHfGi4HdoFEgUwNjbGlbllvCAibd78g2CnRRNDq8VlQ0T03pLdLY7pC/zXif8Sl3PZD9Pg
+      jl1p++PZv0DK6wAIZwr49K60O0wSBSCEYMAvHCq2GUOETOiVuGwKl0ZCPUc0+Qe5P4rLM879
+      wDt2voMb8AHnSd6Wey4u2+KDQ+vLZugTgN9YpeIGrQcwmrr1uVcxhc+7Us/HZd2cHGJv4G7z
+      IuG6/hiEPJr+IXfnfhDHsuK9w+jaa9InADPtcPaFFxgfn6Tph+Rs9QV1xY3xBvMSt6eejcu2
+      8IfYm2QStm6De++9m1deXcQegfP//cC0VuI3xv9bXM5nHwV25nPho0bi7l23MqS0WTw/hJvs
+      CHCLeY2q3RlXNi0eHmJvBsMQIYeMlU5ZqybXI+Tnsn8Sl6ecM0Dy8v1s9jF8o3Xhn80cBP76
+      tvV3p7jbeqVr+U4Yt/IcY1uaZ+LWvTx7kciZwrnJNn6AR1L/j4fyX43LjvZ32XsH5htDFxHv
+      TT/dKVsbH8EfSj0DonWxLewTO9637eCEcZ1D65YvpRdhJwRw8vQdnH/5CkEowdzS/BX7nL/h
+      fI/VTGukFt2ygY9texvHjHnut87G5ax4cNvbeLN1jkLmT+PyjH4/sIEAojDEb7o0g5DciA4j
+      ZoqQlGjGZY3RvC/8YOp5IudCq2DsjOnp3alneLDwpbjs6B9mu5/D3GFe5hanc0cqrVUwSHgd
+      Omqu8vQLL6EJ0XURXFxepOoGSL9OtjBBubhMKpvFiDSsbJ5C9uZyhH3I+Q7vn/ofcTlt3cYF
+      JobYI8WgfNj5Dg+NfSMuH9Dfmljvbzrf7RdA2GzgS4Hl+60jQPs6QAhahhgfikvL5KbGKS3M
+      sbwS8NYHpgceI2zYjrA+p1E0mHNpI0cYUYhJsL7ilsYI641Fsj8mN4wFfbGNHGHdqe6Pxeup
+      Z3VumH+24gjrd3BJ2X39EoVRn9MrCpMdYROiRMG8Hsd02STsW+8RkZT9AtDS4zz41vsAwVja
+      iuOV1QpYDpadws6k8CoVpg4e5cghnWrNpZBtvTu01x1hfU4jLbmeHNAR9ojzLO+c/g9xLOX8
+      G57w7+2rN6gjrDemif6Y2DBm9MU2coR1p7o/Fq8n0a0VwzDQhWyPDdqO6QYBW3GE9Tu4khxh
+      vU4vTU92hGmaYP3uRtd0or71riGF6BdArTTPV778x0TYfOLn/g5jqdZV8LGTvQNZD/fJ41AQ
+      EtG1f08+2h3X5/mo83hcPm3MsLpL7/PsBp8e/wKR23ntQfCJbW/jPekfcWbsf8XlW43T294G
+      JFwE56eP8f73Pcy5l69hasousJ4PpJ/k0en/HJdT9m8h6/31jhmLfCjz3bhsm+/kmSEK4CPO
+      /41PMybTx4GfGlpfBmVKK5M3r8bltOayEy/nJ97icQMIqyvUmj6Z17iXrNgaZ8xL/N7UZ+Ky
+      nfl77MTG+eHMd6F9/aKl3rDt89/P9AnAXbmMb01yzz1v6PuUhGL7UVbr4dInAHvsEOUXv8+S
+      sHjg5M11a1MxfN5kvYSTfiou57SHtjS/e62X+NXC78flgnjPpqbvE4DXqKGZFhY6QRRhDjjy
+      O4AfhHzm9zrnvicPFvjU+960qQ718pnxzxNGrQcxwkyzE08iFbvHW+yz3Jv9Vlx2xK9s6VWU
+      Ca1CxroYly0R4G1i+j4BWOkcM5M5zl+4zmbPgKJI8vT5ubjsbYOn2BQhulibT/9zgdfil/Nf
+      5Rem/jwuj2vv3lRyFDc/fQIQmo4bQFBd3vcXwSYhYt076GJEX2dQbEzCfc6Acy/+GNvJKluk
+      4qYn4Taozi0njzJfalJIq1dBt4tprcSjqc7LWKeMKSA/vA4pgEQBCCIpEX6DiuuT2oOusI9m
+      HqecOx+XBX9riL0ZjGPGAp/KfTMuW9btwL0bT6DYFfrvApVmKQZpTp0+yJhjJU0zdO4yLxKl
+      frwuos7VFDdG3zWAEALDNLFtWz2kUdz09H8VonCYd953eBh9USh2nYHtXrVKuWuIJLdaJlMo
+      oKMRSkinhnu69H7n+7wl1/kujS0+uMmnBopRZGABaJpOcXkJy7DwFl4lPT7OlUsXqJRD7n7T
+      XYRhSNhjTpAJw+xs1hCTZMjoJQxD7jYvEK37Bo0IvQ2MFjduiEkyZMiEIZKgP9ZbT24wvNKO
+      G2Lk1g0xvZdcYRgObIgZKP/Rjee/ZcwaZL23DDEDv+/86oWXEIaN59bAMKmWixh2mqmJAnW3
+      ia7r6D2vT4uEYXY2a4jpvQ5JMsnouk7vWDUDGy02MMT0D5s0mCFjo2GT+nKzUb2dNsSIzRti
+      1tM/7SbyP6ghSbvx/K8ZYnrn19+uhpZkiNmIMz/RumXXpSQ1RJJin7PpTz6ooZIUNxN76psn
+      H8l8m0bQ+gJaKlNgFL5Prxgue0oAD6WeRfrt79OnpobcG8UooEy/ipFGCUAx0igBKEYaJQDF
+      SKMEoBhphnYX6HNT/wnptr5Pr42fYD8M0KC4+RjqbVD1TE0xbNQpkGKkUQJQjDRKAIqRRglA
+      MdIMfBFcXpojsMdxS/OkcwWqpSLpfA5T6mh2mvxrDJH0K/kvx18nzmVvYT98nlsxGgwsgFzW
+      4Xo9wPea+CslnPE8xYU5lpd93vb2N72mI+zN9rlYAMLQtu5I6mFgR5JyhClHWNzuBkMkbUS1
+      1sBzBWknQ4hOo1RmbOogM1M6q9UGYzlnMEfYDTiSeofoadLNZhxhwRaGSJIJjiSZ4OpiAJfY
+      fnKE9eV/C46wgfKv3Xj+dV0n3MoQSRuRnzyovmOmuOlQF8GKkUYJQDHSKAEoRholAMVIowSg
+      GGmUABQjjRKAYqRRAlCMNEoAipFGCUAx0igBKEYaJQDFSKMEoBhplAAUI83Ar0OXFmcJ7Am8
+      8jya5eDWK6RzOcxIQ3eyFF7DEaZQ7FUGPgIU8jm8wENqKWrFFZyxMcrLC5x7+Sq5jD34GGHb
+      4UjqYZiOsCRXV6LTSznCdsQR1pvDHXOEVWoNfFdgC5/81DSN1VUmZg5z6IARO8LSesjvTv27
+      eBpj7C0YxiNd81GOsPbyKUdYe5n3iyNs4kC3I2xqMrGeITqK1Hu8sQrFXkNdBCtGGiUAxUij
+      BKAYaZQAFCONEoBipFECUIw0SgCKkUYJQDHSKAEoRholAMVIowSgGGmUABQjjRKAYqTZ9DjB
+      QeADGsgIzTAQtN4x7321V6HYD2xaABdffonJ6QMUy0U0XSNqCqaPHCbnWIn1e40Ig8dkKyZf
+      r16nfs/UG8Ree7q1Nvp6s+GkMqFeb6cT2payb6ZSysR2Nm67t96N5nqT+U9cBa+f64Hzn1Bz
+      4PyTlMONtplNnwJJ8vk889fnSTkZ/GaD1UoNw9Bb42DJfpdSr2MH2jH52jFJe2ytnqn757dR
+      vYQkRjLBGdQfk9FGG+eAsV7nkux3M0kp+1xPrZWXkMNB8poQG37++/O64/mPIno3+Na2mRzb
+      9BHAtCyOnroFv1Fh8uRpDKERRBG6biFFkktJ75lDOyZeOybasV5HUv/8Wu6ePkdSQkzTtD73
+      UWJM1xIcRKLPpSQ0AaLX1SVu3BEmEuoJ0T/2mhBoPY4wEnK9Y/nvcYRte/61reS/32GWHNuk
+      I6zdJBNTM62fTscEv2kVKRR7BHXlqhhplAAUI40SgGKkUQJQjDRKAIqRRglAMdIoAShGGiUA
+      xUijBKAYaZQAFCONEoBipLmh13hkFHL1yhXS+Tym1BB2inxGDZCh2H/c0BEgcBvY+RwrC9d4
+      8dxFMo693f1SKHaFGzoCGLZNfX6e/OQBpid1Ku0BMhSK/cYNCUDoJidP3RqXW8PzhEgE2h0f
+      6NSbuIUwDNFufz9rb5WL/JFW7La/BoHbijlTrdgtjyDdUitm5QjDEHHyIbSpO1sz1K1WveMP
+      QuFY3E4URYijb0VLj8exEA0O34emd5xqkWYhDv4EWuh3YqYD02/o6ndk5WHy9u5YahLGb+mK
+      SecAmNnuWO4ICL07VjhBlB7vijF+KzLVE5u6g8jMdcdm7ibU0915PfgmImF2x6bPEEp2J//H
+      HoT8DubfvvH8R7oNM/eg3dEZRygyMzB9pntaewwmTyPkxh7DTROGYZ8B42aJRVGEEKLLWLFR
+      DOgytqw5l3pjURTtmeXb67FB87/ZNrZVAAC11SLFSgM/CDl1orWXaFTLLJeqBGHE8WNH0TRB
+      s15hYblMJCMOHzmKqWv4zRpz80Ug5MChY9imRug3uDq7hKZHTM4cxbF1ZNjk0uV5TCOiMH2U
+      bMoA6XPp0hyGIclNHCLvWCADLl++hq5DZmyGsWwKZMjVK7NouiCdm2A8nwEZMXv1KkLTsDMF
+      JsdyICXXZq8gNB0jlWV6ogDA9dkrRELHsNPMTLb2ePNzs4RSoJkpDk5PALB4/Rp+BMKwODQz
+      BcDS/BxeBAidwwdbxqKVxXncICJC4+ihAwAUlxdoNENCCceOHAKgXFyi2vAIIzh+9DAAldIK
+      qzUXP5KcPHZkc/lvVFhYusH8R00uXdpb+feDiOz4FGPZ9Lo2NFK5cSbWt6HrWE6eqbEcsIO3
+      QdfrSrb/7/t+VyyKZMvDuU6CkYwIe0c2BGQYdsXCKCQMw860sj0C4ro2AMIwQtDtMQ2jqH3K
+      1t3fPk9tFOEH3e1KJGEQsN7iK6Owf5lllDhiJFFE2DtCox/0+4ijkGD9SJDto0j3/GTiSJDQ
+      OiXtlNr5isL1VZBr62R9/qOo3da6WO86kWvrrzv/YRh2tbuWkzDoXSchPauklauEdRL2eamj
+      /pEqpcQPupejtazdjbTaCLpi2y6ATH6co0cOc8vJ43Gs0WiiIUETsRHca7oEvodpWwTtLSLw
+      PRrVCoGU+EF7RQuoVSsUV6uYhtZe3hCJjmkIvLV60sNAwxcC122vLBng+z6aYdD01lZghN90
+      qTd9mq4Xt9Go11hcXsG2O+esfhiSsi08z4tjmmHjey5Bs3OO6fk+fijRZLguFlCt1QjWTes3
+      XeqleZp0bhk3PZ9UKtX+3Ex72kAiQz8WFkDDbeJ7HoZpxjHXbVKpVtpG8LXFC6lUatRdNw4F
+      vodhWMgoite922yiAwgt3sh8r4nve5i2Gec/DH3cWgU/kjT9tXUiqFVWWSlVscy1TSgkkhqW
+      oeH57X5HPoam40nZybWM8P0AdH3dDlHi+x61ZpPmWr8FuI06i0tL2HbnLqMfhKRSdtc6QTfJ
+      ak2aTb+7Dc3A9zptBL5HrbGuDXbpQdjYWIG665JOOejtoS4dJ8OhY8cJ3HrLSA6Ydhonm8XU
+      NPT2xq7pKQ7OTDIxORV3Vug2RE1WKy6ZdHuD0B18v0KlXCefaydMs5g5MEPkuZjm2vW+jm3b
+      iCjCiX3NghOnTmFZNimrs4E56RQrK8uk0p07XKYG5fIqqUw2jqUzOWbGc0TrDNqaAMdxcDKZ
+      ODZ18BCGaZJbd9s446RYXl7CSqXjWM6xmF9a7o5ls+RyWeq1eqd/Tqq1Z9Y69zIyhUkOz4wz
+      OdEZxTOddqjXa5imFXvIs5kspXIJXTcx2rm27TQTU9NUiqU4Zhg2wjDwXZd0qn0eLUxOnTpG
+      KpPF1EUcS1lae520dyK6jYZPreKSW7tLKHSmDxwgaFQQ8bCuGrZtEzSb2OuW+dDhIxTGxsmt
+      85+bhs5qudyVG10GzJebZLPtmGYwPj5G2GygxzsMDUMXBEFAet062RUB6KbNbbed5ujhA/EF
+      S+g3uXp1Ftfz4j2QDHxcLyAMXJpea2/jNUqUKg1Cr0KxGrTrVfGbHoZtslxqqzms0fQgm02x
+      XFzbSCSzl15lbrmCk2onon1EKdfqWLEoIubnFkilLK7NLcT9dr0Q0zSprZbiWLXhki/ku2KV
+      cpmllRKW1dmwm16AQCLWieLatWtUfY168XocK5WraJqGW6/FsZVimUI2S63e2dhXV8sI3USu
+      O8pUqzUOHj5K6Hf2aLXiAourLsvLS502iiXSKYu66xK2j7aV1RLZfAHfb+C19+yNRpWFa7No
+      dgrPa7XjezVkEGGlU1Sqa3vYgJfOv0K9VmXtAIxwCWouesqiuNpoBz08NyKbc1gpVeNpVxYW
+      8IWB564dRUN8PyLlpGnUOnm4dm0OQ4PVaicPDbdJMwipV8qd/NfqTOUNimttRD4rxQrVWhWv
+      uXakiGiGAp2I+ro2tv0ieHAknhfQGlfaaB8FWrHWBbuBrgukjPD8EN+tYjkFLENrxwJMIQk0
+      C0tvTdts+pg6BBhY8elSxPJKkanJzh5Ryojl5SJT8VjHkmq5hGa3jlC21dqD1aurlFarTB04
+      iNX+DIlbr7JSWmVy+gC22dojep6HZVlIKWOBJ8Xq1VVcP8QwLPK5TDy/WjMkl01jma12m26N
+      St0nn3PiWOC5LBfL+KHk6OGDAISBx9LyCl4g44tlGYU0/ZBarcrkROuCPAo8vEhjaeEaBw8d
+      w9AFMvRpBlBavs749BFsUyMKfPwIAncVYY/j2BpRFOL5AcKv0dQL5NN661ok9FleWsApHCKb
+      1kFKlpcWSTsWTekwnrVASorLS9hpm2ZoMJ53QEpWyyusVuvkxqYoZNMgJZXVEuVKjWx+nLF8
+      BqTEbTYxTZN6o0Eu2zrilovL+JEkjDQOtG84rJZWqLketlNgIt+a38ryIqadJohgvNC6qC6t
+      LKFZacIwZHysdVE9xC+aCKx1pxsbxYTQsC0N2xrvibU2DGvdtGvn71bP9Os3/jjWNdC3IFsY
+      pxcnm8fJdg0PTsrJctjJdsWsdl/W345LijnZPL2PC1NOllRP0E5lsHveLCkvL1L3NdxGHWgJ
+      oFpcpNKI8NwG0BJAvbTI1ZKH32zEAvBqZS4u1iBscqA9P79R5eK1FQzhk59s7QPDwOXCq9dJ
+      WyETBwpga8jQ45ULl8g5kBrPQVoH6XP27MtM5DVWG2FLAITMzy8yXrCJUodaAiDi+vwCY2MO
+      oTHBeB5AMjc3T76QpVyptQQAzM1dJ1fIU16ttAQAXLl0kWx+jKYfxgJYWlzEyRVwvQBoLd/y
+      0iJ22qLWSLUEgGRxcYl8IYuP0xIAsLC4RK5QwAtFLIAhHgEUiuGj3gZVjDRKAAMmDw8AAAAJ
+      SURBVIqR5v8Dp692bTqLNagAAAAASUVORK5CYII=
+    </thumbnail>
+    <thumbnail height='192' name='calls_in_out' width='192'>
+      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
+      DIBE+z/vSFztBczQ7AAAAABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>
